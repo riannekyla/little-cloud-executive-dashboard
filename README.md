@@ -1,6 +1,6 @@
 # ☁️ Little Cloud Executive Business Intelligence Dashboard
 
-An interactive Tableau Business Intelligence dashboard developed for **Little Cloud**, a fictional global fashion retailer. This project analyzes executive sales performance, product trends, customer behavior, and store operations through interactive KPIs, drill-downs, filters, and visualizations to support data-driven decision-making.
+An interactive Tableau Business Intelligence dashboard developed for **Little Cloud**, a fictional global fashion retailer. This project analyzes sales performance, product trends, customer behavior, and store operations through executive KPIs, interactive filters, drill-downs, and data visualizations to support data-driven decision-making.
 
 ## 📊 Dashboard Pages
 - Executive Overview
@@ -24,4 +24,4 @@ An interactive Tableau Business Intelligence dashboard developed for **Little Cl
 *The dataset is not included in this repository due to GitHub file size limitations. Please download it directly from Kaggle.*
 
 ## 🔗 Tableau Public
-View the interactive dashboard here: **[https://public.tableau.com/views/LittleCloudGlobalFashionRetailExecutiveDashboard/ExecutiveOverview?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link]**
+View the interactive dashboard here: **[Little Cloud | Global Fashion Retail Executive Dashboard](https://public.tableau.com/views/LittleCloudGlobalFashionRetailExecutiveDashboard/ExecutiveOverview?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
