@@ -25,3 +25,21 @@ An interactive Tableau Business Intelligence dashboard developed for **Little Cl
 
 ## 🔗 Tableau Public
 View the interactive dashboard here: **[Little Cloud | Global Fashion Retail Executive Dashboard](https://public.tableau.com/views/LittleCloudGlobalFashionRetailExecutiveDashboard/ExecutiveOverview?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
+
+## 📸 Dashboard Preview
+
+### Executive Overview
+
+![Executive Overview](executive-overview.png)
+
+### Product Performance
+
+![Product Performance](product-performance.png)
+
+### Customer Insights
+
+![Customer Insights](customer-insights.png)
+
+### Store Performance
+
+![Store Performance](store-performance.png)
